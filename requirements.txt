@@ -1,0 +1,38 @@
+# Core dependencies
+pydantic>=2.0.0,<3.0.0
+sqlalchemy>=2.0.0,<3.0.0
+fastapi>=0.100.0,<1.0.0
+streamlit>=1.28.0,<2.0.0
+
+# Database
+alembic>=1.12.0,<2.0.0
+psycopg2-binary>=2.9.0,<3.0.0
+
+# AI/ML - LangGraph ecosystem
+langchain>=0.1.0,<1.0.0
+langgraph>=0.1.0,<1.0.0
+langchain-openai>=0.1.0,<1.0.0
+langchain-community>=0.1.0,<1.0.0
+langsmith>=0.1.0,<1.0.0
+openai>=1.0.0,<2.0.0
+httpx>=0.25.0,<1.0.0
+requests>=2.31.0,<3.0.0
+
+# Email integration
+google-auth>=2.0.0,<3.0.0
+google-auth-oauthlib>=1.0.0,<2.0.0
+google-auth-httplib2>=0.2.0,<1.0.0
+google-api-python-client>=2.0.0,<3.0.0
+
+# Utilities
+python-dotenv>=1.0.0,<2.0.0
+uvicorn>=0.23.0,<1.0.0
+python-multipart>=0.0.6,<1.0.0
+
+# Development dependencies
+pytest>=7.0.0,<8.0.0
+pytest-asyncio>=0.21.0,<1.0.0
+black>=23.0.0,<24.0.0
+isort>=5.12.0,<6.0.0
+flake8>=6.0.0,<7.0.0
+mypy>=1.5.0,<2.0.0
